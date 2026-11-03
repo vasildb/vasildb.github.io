@@ -1,5 +1,5 @@
 ---
-title: The lamppost in front of my house
+title: The lamppost in front of my home
 date: 03-11-2026
 photos: one-pole-eight-skies.jpg (-post)
 ---
