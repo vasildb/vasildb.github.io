@@ -35,6 +35,8 @@ jobs:
           path: dist/
 
   deploy:
+    # The github-pages environment only accepts deploys from main, so PRs just build.
+    if: github.event_name != 'pull_request'
     permissions:
       contents: 'read'
       pages: 'write'
